@@ -1,0 +1,16 @@
+# Ignore data (large files)
+nba_data/
+*.csv
+*.sql
+*.json
+*.zip
+*.db
+
+kaggle.json
+
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+venv/
+.env/
